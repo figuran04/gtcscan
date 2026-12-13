@@ -29738,6 +29738,21 @@
             ],
             "hash": "8b8a90cf07f7b220ee49bc29b3b59ea4ad200494db706ab5945831a9570caaa9",
             "prevHash": "921685a0db7917ec3a1aed6ab5236bb4542ca9b761c5d2590ef67665a1c8505f"
+        },
+        {
+            "index": 1963,
+            "timestamp": "2026-12-13T10:27:37Z",
+            "transactions": [
+                {
+                    "from": "coinbase",
+                    "to": "github-action",
+                    "amount": 0.29965625,
+                    "timestamp": "2026-12-13T10:27:37Z",
+                    "txid": "4baaa0c9bd9d4a6424a9c95751eead02f7f315982bcda8a3271cbf4ecd19234c"
+                }
+            ],
+            "hash": "a79a40e736bc401bb95276cd00be9b878ff6b14f87077ddba4eeff4c94dfdf40",
+            "prevHash": "8b8a90cf07f7b220ee49bc29b3b59ea4ad200494db706ab5945831a9570caaa9"
         }
     ]
 }
